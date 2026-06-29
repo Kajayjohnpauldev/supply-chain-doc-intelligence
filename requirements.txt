@@ -1,0 +1,27 @@
+# Web API
+fastapi>=0.110
+uvicorn[standard]>=0.29
+
+# Data models / config
+pydantic>=2.6
+python-dotenv>=1.0
+
+# PDF text extraction
+pdfplumber>=0.11
+
+# Database (MySQL)
+SQLAlchemy>=2.0
+PyMySQL>=1.1
+
+# LLM access (local, open-weight) via Ollama
+ollama>=0.3
+
+# Demo UI + its HTTP calls to the API
+streamlit>=1.33
+requests>=2.31
+
+# Tests
+pytest>=8.0
+
+# Generating the sample PDFs (Step 10)
+reportlab>=4.0
